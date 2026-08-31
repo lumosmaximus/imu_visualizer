@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# captured logs / recordings
+*.csv
+*.log
+
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
